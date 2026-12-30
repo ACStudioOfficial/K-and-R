@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.out
+*.bin
+/build/
+
+# Debugging
+core
+core.*
+valgrind.log
+vgcore.*
+
+# Editors
+*~
+.kateproject.local
